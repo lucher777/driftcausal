@@ -3,7 +3,7 @@
 **Clock-Drift- and Offset-Corrected Spectral Granger Causality and Partial Directed Coherence for Asynchronous Physiological Recordings**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 
 `driftcausal` is a lightweight Python library implementing **Drift-Invariant Nonparametric Spectral Factorization and Partial Directed Coherence (`DI-PDC`)**, **Drift-Invariant Spectral Granger Causality (`DI-Granger`)**, **Drift-Invariant Gaussian-Copula Transfer Entropy (`DI-TE`)**, and closed-form expressions for drift-induced coherence loss for asynchronous wearable and multimodal physiological sensors.
 

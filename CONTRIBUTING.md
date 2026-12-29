@@ -4,7 +4,7 @@ Thank you for your interest in contributing to `driftcausal`.
 
 ## Development Setup
 
-1. Clone the repository and create a Python 3.9+ virtual environment.
+1. Clone the repository and create a Python 3.10+ virtual environment.
 2. Install dependencies (`numpy`, `scipy`, `pytest`).
 3. Run the test suite:
    ```bash
