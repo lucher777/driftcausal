@@ -1,0 +1,9 @@
+site_name: driftcausal
+site_description: Clock-drift-invariant nonparametric spectral causality estimation and spurious-causality bounds
+repo_url: https://github.com/lucher777/driftcausal
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Tutorial: tutorial.md
+  - API Reference: api.md
